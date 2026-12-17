@@ -1,0 +1,16 @@
+import cv2,numpy as np
+def hx(p): return '#%02X%02X%02X'%tuple(int(v) for v in p[::-1])
+def med(f,x0,y0,x1,y1):
+    im=cv2.imread(f); h,w=im.shape[:2]; r=im[int(y0*h):int(y1*h),int(x0*w):int(x1*w)].reshape(-1,3); return hx(np.median(r,0))
+print('fundo carrossel malva',med('baixadas/Dcd22AOD5ol_03.jpg',.05,.75,.95,.9),med('baixadas/De_uqGdl-Fs_02.jpg',.05,.8,.3,.95))
+print('cartao vinho',med('baixadas/De_uqGdl-Fs_05.jpg',.22,.71,.3,.73))
+print('fundo claro',med('baixadas/De_uqGdl-Fs_03.jpg',.02,.85,.3,.95))
+print('creme',med('baixadas/De_uqGdl-Fs_02.jpg',.2,.63,.22,.65))
+print('feedbacks',med('baixadas/C9lYuVExJN__02.jpg',.6,.8,.9,.9))
+print('placa dourada',med('baixadas/Dcd22AOD5ol_01.jpg',.36,.26,.37,.33),'marmore',med('baixadas/Dcd22AOD5ol_01.jpg',.8,.03,.95,.06))
+print('fachada',med('google/g01.jpg',.4,.33,.45,.4),'parede',med('quadros2/DbdZeGuDC3__053.jpg',.05,.2,.3,.35),'sofa',med('quadros2/DbdZeGuDC3__053.jpg',.75,.6,.9,.65))
+print('titulo glass',med('baixadas/DfHnuZfodrz_02.jpg',.05,.15,.6,.3))
+im=cv2.imread('baixadas/DfHnuZfodrz_02.jpg'); h,w=im.shape[:2]; r=im[int(.12*h):int(.35*h),int(.04*w):int(.62*w)].reshape(-1,3); g=r.sum(1); print('tinta titulo',hx(np.median(r[g<=np.percentile(g,4)],0)))
+im=cv2.imread('quadros/DbdZeGuDC3__056.jpg'); print('fim reel',hx(np.median(im[100:300,100:900].reshape(-1,3),0)),'logo',hx(im[700:1200].reshape(-1,3)[np.argmin(im[700:1200].reshape(-1,3).sum(1))]))
+cv2.imwrite('raw/logo1.jpg',im[780:1120,250:830])
+cv2.imwrite('raw/logo2.jpg',cv2.imread('quadros2/DcwvZiQPQ-5_002.jpg')[750:1200,150:950])

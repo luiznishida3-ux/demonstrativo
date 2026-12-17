@@ -1,0 +1,217 @@
+===== fresha.html 235732
+<meta content="Instantly book salons and spas nearby" name="description" data-next-head=""/>
+<meta content="en_US" property="og:locale" data-next-head=""/>
+<meta content="Fresha - Instantly book salons and spas nearby" property="og:site_name" data-next-head=""/>
+<meta content="https://www.fresha.com/lvp/her-clinic-concept-micropigmentacao-e-estetica-avenida-coronel-silva-telles-yX8rL0" property="og:url" data-next-head=""/>
+<meta content="website" property="og:type" data-next-head=""/>
+LD {"@context":"https://schema.org","@graph":[{"@type":["HealthAndBeautyBusiness","BeautySalon"],"@id":"https://www.fresha.com/lvp/her-clinic-concept-micropigmentacao-e-estetica-avenida-coronel-silva-telles-yX8rL0#business","url":"https://www.fresha.com/lvp/her-clinic-concept-micropigmentacao-e-estetica-avenida-coronel-silva-telles-yX8rL0","mainEntityOfPage":"https://www.fresha.com/lvp/her-clinic-concept-micropigmentacao-e-estetica-avenida-coronel-silva-telles-yX8rL0","name":"Her Clinic Concept Micropigmentação e Estética","description":"Book with Her Clinic Concept Micropigmentação e Estética at Av. Cel. Silva Telles, 903 - Cambuí, Campinas - SP, 13024-000, Brazil","telephone":"+55 19 99135-8555","sameAs":["https://www.google.com/maps/place/?q=place_id:ChIJR4UUUWTPyJQRvEiQ_c4Wi94","https://herconcept.com.br/"],"address":{"@type":"PostalAddress","streetAddress":"Av. Cel. Silva Telles, 903 - Cambuí, Campinas - SP, 13024-000, Brazil","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-22.8931664,"longitude":-47.0489706},"image":[{"@type":"ImageObject","url":"https://images.fresha.com/lead-images/placeholders/beauty-salon-52.jpg?class=venue-gallery-mobile","caption":"Her Clinic Concept Micropigmentação e Estética"}],"hasOfferCatalog":[{"@type":"OfferCatalog","name":"Facials and skincare","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Dermaplaning"}}]}]},{"@type":"WebSite","@id":"https://www.fresha.com/#website","url":"https://www.fresha.com/","name":"Fresha","publisher":{"@id":"https://www.fresha.com/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.fresha.com/search?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://www.fresha.com/#organization","name":"Fresha","legalName":"Fresha.com SV Limited","url":"https://www.fresha.com/","logo":"https://www.fresha.com/logo.png","foundingDate":"2015","description":"Fresha is a booking and commerce platform for salons, spas, barbershops, and beauty and wellness businesses.","sameAs":["https://www.linkedin.com/company/heyfresha","https://www.instagram.com/fresha","https://www.facebook.com/TeamFresha","https://www.crunchbase.com/organization/fresha"]},{"@type":"BreadcrumbList","@id":"https://www.fresha.com/lvp/her-clinic-concept-micropigmentacao-e-estetica-avenida-coronel-silva-telles-yX8rL0#breadcrumbs","itemListElement":[{"@type":"ListItem","@id":"https://www.fresha.com/","item":"https://www.fresha.com/","position":1,"name":"Home"},{"@type":"ListItem","@id":"https://www.fresha.com/lp/en/bt/beauty-salons","item":"https://www.fresha.com/lp/en/bt/beauty-salons","position":2,"name":"Beauty Salon"},{"@type":"ListItem","@id":"https://www.fresha.com/lp/en/bt/beauty-salons/in/brazil","item":"https://www.fresha.com/lp/en/bt/beauty-salons/in/brazil","position":3,"name":"Brazil"},{"@type":"ListItem","@id":"https://www.fresha.com/lp/en/bt/beauty-salons/in/br-campinas","item":"https://www.fresha.com/lp/en/bt/beauty-salons/in/br-campinas","position":4,"name":"Campinas"},{"@type":"ListItem","@id":"https://www.fresha.com/lp/en/bt/beauty-salons/in/br-campinas/cambuí","item":"https://www.fresha.com/lp/en/bt/beauty-salons/in/br-campinas/cambuí","position":5,"name":"Cambuí"},{"@type":"ListItem","@id":"https://www.fresha.com/lvp/her-clinic-concept-micropigmentacao-e-estetica-avenida-coronel-silva-telles-yX8rL0","item":"https://www.fresha.com/lvp/her-clinic-concept-micropigmentacao-e-estetica-avenida-coronel-silva-telles-yX8rL0","position":6,"name":"Her Clinic Concept Micropigmentação e Estética"}]}]}
+
+Her Clinic Concept Micropigmentação e Estética - Av. Cel. Silva Telles, 903 - Cambuí, Campinas - SP, 13024-000, Brazil | Fresha
+All treatments
+Current location
+Any time
+Search
+Log in or sign up
+Download the app
+Help and support
+For businesses
+Home
+Beauty Salon
+Brazil
+Campinas
+Cambuí
+Her Clinic Concept Micropigmentação e Estética
+Her Clinic Concept Micropigmentação e Estética
+Show number
+Av. Cel. Silva Telles, 903 - Cambuí, Campinas - SP, 13024-000, Brazil
+Get directions
+Call to book
+Website
+Back
+Services
+Dermaplaning
+Find Facials and skincare services near me
+Dermaplaning
+Find Facials and skincare services near me
+Suggest an update
+This page uses publicly available information to help people discover this venue. The business is not currently affiliated with or partnered with Fresha, get in touch with us to update the information.
+Get in touch
+Av. Cel. Silva Telles, 903 - Cambuí, Campinas - SP, 13024-000, Brazil
+Opening times
+Monday
+9:00 AM - 8:00 PM
+Tuesday
+9:00 AM - 8:00 PM
+Wednesday
+9:00 AM - 8:00 PM
+Thursday
+9:00 AM - 8:00 PM
+Friday
+9:00 AM - 8:00 PM
+Saturday
+8:00 AM - 1:00 PM
+Sunday
+Closed
+Book online with venues nearby
+Previous
+Momento Autocuidado Campinas
+5.0 rating
+5.0
+Jardim São Gabriel, São Paulo
+Other • 848 reviews
+Studio Ulli
+5.0 rating
+5.0
+Parque Taquaral, Campinas
+Nails • 449 reviews
+Mit Tanaka Massagem Relaxante
+5.0 rating
+5.0
+Bosque , Campinas
+Massage • 144 reviews
+Studio Paé
+5.0 rating
+5.0
+Cidade Satélite Íris, São Paulo
+Hair Salon • 20 reviews
+Sempre Bonita Studio de Beleza
+5.0 rating
+5.0
+Jardim Myrian Moreira Da Costa, São Paulo
+Nails • 7 reviews
+Will Nails
+5.0 rating
+5.0
+Jardim Myrian Moreira Da Costa, São Paulo
+Nails • 7 reviews
+Studio Personal hair
+5.0 rating
+5.0
+Jardim Itaguacu I, São Paulo
+Beauty Salon • 2 reviews
+M BEAUTY
+Jardim Adelaide, São Paulo
+Hair Salon
+Studio Yasmim Soffiatti
+Proenca, São Paulo
+Eyebrows & Lashes
+Lulú Naice Nails
+Jardim Novo Campos Eliseos, São Paulo
+Nails
+Next
+Momento Autocuidado Campinas
+5.0 rating
+5.0
+Jardim São Gabriel, São Paulo
+Other • 848 reviews
+Studio Ulli
+5.0 rating
+5.0
+Parque Taquaral, Campinas
+Nails • 449 reviews
+Mit Tanaka Massagem Relaxante
+5.0 rating
+5.0
+Bosque , Campinas
+Massage • 144 reviews
+Studio Paé
+5.0 rating
+5.0
+Cidade Satélite Íris, São Paulo
+Hair Salon • 20 reviews
+Sempre Bonita Studio de Beleza
+5.0 rating
+5.0
+Jardim Myrian Moreira Da Costa, São Paulo
+Nails • 7 reviews
+Will Nails
+5.0 rating
+5.0
+Jardim Myrian Moreira Da Costa, São Paulo
+Nails • 7 reviews
+Studio Personal hair
+5.0 rating
+5.0
+Jardim Itaguacu I, São Paulo
+Beauty Salon • 2 reviews
+M BEAUTY
+Jardim Adelaide, São Paulo
+Hair Salon
+Studio Yasmim Soffiatti
+Proenca, São Paulo
+Eyebrows & Lashes
+Lulú Naice Nails
+Jardim Novo Campos Eliseos, São Paulo
+Nails
+See all
+Treat yourself anytime, anywhere
+Other businesses in Cambuí
+Medspas
+Beauty Salons
+Hair Salons
+Massages
+Nail Salons
+Spas & Saunas
+Tanning Studios
+Tattooing & Piercing
+Physical Therapy
+Waxing Salons
+Acupuncture Treatments
+Chiropractors
+Dermaplaning
+Spa Pedicures
+Other businesses in Campinas
+Medspas
+Barbers
+Beauty Salons
+Eyebrows & Lashes
+Fitness & Recovery
+Hair Salons
+Massages
+Nail Salons
+Personal Trainers
+Spas & Saunas
+Tanning Studios
+Tattooing & Piercing
+Physical Therapy
+Waxing Salons
+Acne Facials
+Acne Treatments
+Acrylic Nails
+Acupressure Massages
+Acupuncture Treatments
+Ayurvedic Massages
+Back Wax
+Balayage Hair Colouring
+Beard Trims
+Bikini Wax
+Blow Dries
+Body Piercing
+Body Scrubs
+Body Wraps
+Brazilian Wax
+Her Clinic Concept Micropigmentação e Estética
+Call to book
+Get the app
+About Fresha
+Careers
+Help and support
+Blog
+Sitemap
+For business
+For partners
+Pricing
+Support
+Status
+Legal
+Privacy Policy
+Terms of service
+Terms of use
+Cookie policy
+Find us on social
+Facebook
+Linkedin
+Instagram
+English (US)
+© 2026 Fresha.com SV Ltd
+

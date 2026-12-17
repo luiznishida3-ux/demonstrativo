@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Her Clinic Concept | Beleza, bem-estar e autocuidado no Cambuí, Campinas</title>
+<meta name="description" content="Her Clinic Concept: beleza, bem-estar e autocuidado no Cambuí, em Campinas/SP. Conheça o espaço e agende pelo WhatsApp.">
+<meta name="theme-color" content="#E9BFB6">
+<link rel="preload" href="assets/fontes/Rosarivo-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fotos/fachada.webp" as="image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2346161F'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='24' text-anchor='middle' fill='%23E3B778'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="pular" href="#servicos">Pular para os serviços</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Her Clinic Concept, início">Her.</a>
+  <nav aria-label="Principal">
+    <a href="#servicos">Serviços</a>
+    <a href="#galeria">Espaço</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+  <section class="jornada" id="inicio" aria-label="Uma visita à Her Clinic Concept">
+    <div class="palco" aria-hidden="true">
+      <canvas id="filme" width="720" height="1280"></canvas>
+    </div>
+
+    <!-- data-frame: quadro do vídeo mostrado quando a tela está centralizada -->
+    <div class="cenas">
+      <div class="cena cena-hero" data-frame="4">
+        <div class="texto">
+          <h1>Um tempo só <em>seu</em>.</h1>
+          <p>Beleza, bem-estar e autocuidado no Cambuí, em Campinas.</p>
+          <a class="botao" data-whatsapp href="#contato">Agendar pelo WhatsApp</a>
+        </div>
+      </div>
+      <div class="cena" data-frame="23">
+        <div class="texto">
+          <h2>Entre. Repare no teto.</h2>
+          <p>Flores acima, luz baixa, um sofá à sua espera.</p>
+        </div>
+      </div>
+      <div class="cena" data-frame="51">
+        <div class="texto">
+          <h2>Conte o que trouxe você.</h2>
+          <p>Na recepção, a conversa vem primeiro.</p>
+        </div>
+      </div>
+      <div class="cena" data-frame="76">
+        <div class="texto">
+          <h2>Agora, só respire.</h2>
+          <p>A sala está pronta. O resto do dia pode esperar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="servicos" id="servicos">
+    <h2 class="sobe">Cuidado, em três frentes</h2>
+    <!-- Trocar ou completar com os procedimentos reais da clínica: um <li> por serviço -->
+    <ul>
+      <li class="sobe">Beleza</li>
+      <li class="sobe">Bem-estar</li>
+      <li class="sobe">Autocuidado</li>
+    </ul>
+    <p class="sobe">Para saber sobre procedimentos e valores, <a data-whatsapp href="#contato">pergunte pelo WhatsApp</a>.</p>
+  </section>
+
+  <section class="numeros" aria-label="Her em números">
+    <!-- Novo número: copiar um bloco e trocar o valor de data-conta e o texto -->
+    <p class="sobe"><strong data-conta="903">903</strong> <span>é o número na porta. Procure a fachada rosa.</span></p>
+    <p class="sobe"><strong data-conta="3">3</strong> <span>cuidados no mesmo lugar: beleza, bem-estar e autocuidado.</span></p>
+  </section>
+
+  <section class="galeria" id="galeria">
+    <h2 class="sobe">O espaço, cômodo a cômodo</h2>
+    <ol>
+      <li class="sobe"><figure><div class="foto"><img src="assets/fotos/fachada.webp" width="720" height="1280" loading="lazy" alt="Fachada rosa com letreiro dourado Her Clinic Concept e o número 903"></div><figcaption>Fachada</figcaption></figure></li>
+      <li class="sobe"><figure><div class="foto"><img src="assets/fotos/lounge.webp" width="720" height="1280" loading="lazy" alt="Lounge com teto de flores, lustre, sofá claro e poltronas rosa"></div><figcaption>Lounge</figcaption></figure></li>
+      <li class="sobe"><figure><div class="foto"><img src="assets/fotos/recepcao.webp" width="720" height="1280" loading="lazy" alt="Balcão de recepção em mármore iluminado, com flores e lustres"></div><figcaption>Recepção</figcaption></figure></li>
+      <li class="sobe"><figure><div class="foto"><img src="assets/fotos/sala.webp" width="720" height="1280" loading="lazy" alt="Sala de atendimento com poltrona rosa reclinada e equipamentos"></div><figcaption>Sala de atendimento</figcaption></figure></li>
+    </ol>
+  </section>
+
+  <section class="convite">
+    <div class="foto"><img src="assets/fotos/parede.webp" width="720" height="930" loading="lazy" alt="Parede de mármore com o letreiro dourado Her Clinic Concept entre flores"></div>
+    <div class="texto sobe">
+      <h2>Vamos marcar o seu horário?</h2>
+      <p>A mensagem já vai escrita. É&nbsp;só&nbsp;enviar.</p>
+      <a class="botao" data-whatsapp href="#contato">Agendar pelo WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer id="contato">
+  <p class="marca">Her. <span>Clinic Concept</span></p>
+  <dl>
+    <div><dt>Endereço</dt><dd><span class="falta">Rua a confirmar</span>, 903<br>Cambuí, Campinas/SP</dd></div>
+    <div><dt>Horários</dt><dd><span class="falta">A confirmar</span></dd></div>
+    <div><dt>Contato</dt><dd><a data-whatsapp href="#contato">WhatsApp</a><br><span class="falta">Número a confirmar</span></dd></div>
+  </dl>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

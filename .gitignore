@@ -1,0 +1,4 @@
+.playwright-mcp/
+__pycache__/
+# HTML bruto de terceiros: contem chaves e tokens das paginas de origem
+research/raw/*.html

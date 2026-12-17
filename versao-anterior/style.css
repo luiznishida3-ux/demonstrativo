@@ -1,0 +1,141 @@
+@font-face{font-family:Rosarivo;src:url(assets/fontes/Rosarivo-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Rosarivo;font-style:italic;src:url(assets/fontes/Rosarivo-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Albert Sans";font-weight:400 600;src:url(assets/fontes/AlbertSans-normal.woff2) format("woff2");font-display:swap}
+
+:root{
+  --reboco:#E9BFB6;   /* rosa da fachada */
+  --petala:#F8E6E0;
+  --vinho:#46161F;
+  --veludo:#A4485A;   /* poltronas */
+  --latao:#E3B778;    /* letreiro */
+  --margem:clamp(1.5rem,6vw,6rem);
+  --respiro:clamp(6rem,14vw,12rem);
+  --saida:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.6 "Albert Sans",system-ui,sans-serif;color:var(--vinho);background:var(--reboco);-webkit-font-smoothing:antialiased}
+h1,h2,.marca,.servicos li,.numeros strong{font-family:Rosarivo,Georgia,serif;font-weight:400}
+h1,h2{line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(2.9rem,14.5vw,3.75rem);line-height:.98}
+h2{font-size:clamp(2.4rem,4.6vw,4.5rem)}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+img,canvas{display:block;width:100%}
+ul,ol{list-style:none;padding:0}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+
+.pular{position:fixed;z-index:20;top:0;left:0;padding:.8rem 1.2rem;background:var(--vinho);color:var(--petala);transform:translateY(-110%)}
+.pular:focus{transform:none}
+
+.botao{display:inline-block;padding:1.05rem 1.9rem;border-radius:99px;background:var(--vinho);color:var(--petala);font-weight:500;text-decoration:none;transition:background-color .2s,transform .16s var(--saida)}
+.botao:active{transform:scale(.97)}
+@media (hover:hover){.botao:hover{background:#6A2532}}
+
+/* Topo */
+.topo{position:absolute;z-index:10;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:1.1rem var(--margem);color:var(--petala)}
+.topo .marca{font-size:1.9rem;line-height:1;text-decoration:none;padding:.4rem 0}
+.topo nav{display:flex;gap:clamp(.8rem,2.5vw,2.25rem);font-size:.95rem}
+.topo nav a{text-decoration:none;padding:.7rem 0}
+@media (hover:hover){.topo nav a:hover{text-decoration:underline}}
+
+/* Jornada: o vídeo fica preso enquanto as cenas passam */
+.jornada{display:grid;background:var(--vinho)}
+.palco{grid-area:1/1;align-self:start;position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:url(assets/fotos/fachada.webp) 50% 20%/cover}
+.palco canvas{height:100%;object-fit:cover;object-position:50% 20%}
+.palco::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgb(45 10 18/.55),rgb(45 10 18/0) 22%),linear-gradient(to top,rgb(45 10 18/.94) 12%,rgb(45 10 18/.72) 38%,rgb(45 10 18/0) 66%)}
+.cenas{grid-area:1/1;position:relative;min-width:0}
+.cena{display:flex;align-items:flex-end;min-height:150vh;min-height:150svh;padding:0 var(--margem) max(3.5rem,env(safe-area-inset-bottom));color:var(--petala)}
+.cena-hero{min-height:100vh;min-height:100svh}
+.cena .texto{max-width:34rem}
+.cena p{margin-top:1.1rem;max-width:30ch;font-size:1.15rem}
+.cena .botao{margin-top:1.8rem;background:var(--petala);color:var(--vinho)}
+@media (hover:hover){.cena .botao:hover{background:#fff}}
+.js .cena .texto{transition:opacity .6s var(--saida),transform .8s var(--saida)}
+.js .cena:not(.ativa) .texto{opacity:0;transform:translateY(24px)}
+.js .cena:not(.ativa) .texto:focus-within{opacity:1}
+
+@media (min-width:900px){
+  .topo .marca{color:var(--vinho)}
+  .jornada{grid-template-columns:1fr 1fr;background:var(--reboco)}
+  h1{font-size:clamp(4.2rem,7.2vw,7.5rem)}
+  .palco{grid-column:2;height:100vh;background-position:50% 8%}
+  .palco canvas{object-position:50% 8%}
+  .palco::after{background:linear-gradient(to bottom,rgb(45 10 18/.6),rgb(45 10 18/0) 20%)}
+  .cena:not(.cena-hero){min-height:115vh}
+  .cena{align-items:center;padding-block:6rem;color:var(--vinho)}
+  .cena .botao{background:var(--vinho);color:var(--petala)}
+  .cena .botao:hover{background:#6A2532}
+}
+
+/* Fade + subida */
+.js .sobe{opacity:0;transform:translateY(28px);transition:opacity .9s var(--saida),transform .9s var(--saida)}
+.js .sobe.visto{opacity:1;transform:none}
+
+/* Serviços */
+.servicos{padding:var(--respiro) var(--margem);background:var(--petala)}
+.servicos h2{font-size:clamp(1.6rem,2.4vw,2.2rem);color:var(--veludo)}
+.servicos ul{margin:clamp(2.5rem,5vw,4rem) 0}
+.servicos li{font-size:clamp(2.6rem,13vw,9.5rem);line-height:1.12;letter-spacing:-.025em}
+@media (min-width:900px){.servicos li{font-size:clamp(5.5rem,10.5vw,9.5rem)}}
+.servicos li:nth-child(2){transition-delay:.08s}
+.servicos li:nth-child(3){transition-delay:.16s}
+.servicos p{font-size:1.15rem}
+
+/* Números */
+.numeros{display:grid;gap:clamp(4rem,9vw,7rem);padding:var(--respiro) var(--margem);background:var(--vinho);color:var(--petala)}
+.numeros strong{display:block;font-size:clamp(9rem,27vw,23rem);line-height:1.1;letter-spacing:-.04em;color:var(--latao);font-variant-numeric:lining-nums tabular-nums}
+.numeros span{display:block;max-width:26ch;margin-top:1rem;font-size:1.2rem}
+@media (min-width:900px){
+  .numeros{grid-template-columns:auto 1fr;align-items:end;justify-content:space-between}
+  .numeros p:last-child{justify-self:end}
+}
+
+/* Galeria */
+.galeria{padding:var(--respiro) var(--margem);background:var(--reboco)}
+.galeria ol{display:grid;gap:4rem;margin-top:clamp(3rem,7vw,6rem);counter-reset:foto}
+.galeria li{counter-increment:foto}
+.galeria li:nth-child(even){margin-left:18%}
+.galeria li:nth-child(odd){margin-right:8%}
+.foto{overflow:hidden}
+.foto img{height:100%;object-fit:cover}
+.galeria .foto{aspect-ratio:4/5}
+.galeria li:nth-child(2) .foto,.galeria li:nth-child(3) .foto{aspect-ratio:3/4}
+.js .foto img{height:114%;transform:translateY(var(--desloca,-6%))}
+figcaption{display:flex;align-items:baseline;gap:.9rem;margin-top:.9rem}
+figcaption::before{content:counter(foto);font:400 2.2rem/1 Rosarivo,Georgia,serif;color:var(--veludo)}
+@media (min-width:900px){
+  .galeria ol{grid-template-columns:repeat(12,1fr);gap:7rem 2rem;align-items:start}
+  .galeria li:nth-child(n){margin:0}
+  .galeria li:nth-child(1){grid-column:1/8}
+  .galeria li:nth-child(2){grid-column:9/13;margin-top:10rem}
+  .galeria li:nth-child(3){grid-column:1/6;margin-top:3rem}
+  .galeria li:nth-child(4){grid-column:7/13}
+}
+
+/* Convite */
+.convite{display:grid;background:var(--petala)}
+.convite .foto{aspect-ratio:1}
+.convite .texto{padding:4.5rem var(--margem) 5.5rem}
+.convite p{margin:1.2rem 0 2rem;font-size:1.15rem}
+@media (min-width:900px){
+  .convite{grid-template-columns:1fr 1fr;align-items:center}
+  .convite .foto{aspect-ratio:auto;height:min(100vh,56rem)}
+}
+
+/* Rodapé */
+footer{padding:clamp(4rem,8vw,7rem) var(--margem) max(3rem,env(safe-area-inset-bottom));background:var(--vinho);color:var(--petala)}
+footer .marca{font-size:clamp(3rem,6vw,5rem);line-height:1;color:var(--latao)}
+footer .marca span{font:400 1.1rem "Albert Sans",system-ui,sans-serif;color:var(--petala)}
+footer dl{display:grid;gap:2.2rem;margin-top:3.5rem}
+footer dt{color:var(--latao);margin-bottom:.3rem}
+footer dd a{display:inline-block;padding:.35rem 0}
+.falta{border-bottom:1px dashed currentColor}
+@media (min-width:700px){footer dl{grid-template-columns:repeat(3,1fr)}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .sobe,.js .cena .texto,.js .cena:not(.ativa) .texto{opacity:1;transform:none;transition:none}
+  .js .foto img{height:100%;transform:none}
+  .botao{transition:none}
+}
